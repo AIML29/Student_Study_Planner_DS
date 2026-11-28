@@ -1,0 +1,29 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Dataset files
+*.csv
+*.xlsx
+*.zip
+
+# Environment and secret files
+.env
+.env.*
+
+# Model files
+*.pkl
+*.joblib
+
+# Operating system files
+.DS_Store
+Thumbs.db
