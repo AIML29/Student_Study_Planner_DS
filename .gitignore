@@ -27,3 +27,4 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+!data/processed/best_student_score_model.joblib
